@@ -1,0 +1,14 @@
+.shop {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.content h1 {
+  margin-top: 0;
+}
+
+@media (max-width: 900px) {
+  .shop { grid-template-columns: 1fr; }
+}

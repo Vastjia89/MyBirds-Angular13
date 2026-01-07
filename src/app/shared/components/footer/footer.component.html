@@ -1,0 +1,43 @@
+<footer class="footer">
+  <div class="inner">
+    <div class="brand">
+      <div class="logo">MyBirds </div>
+      <p class="tagline">
+        Demo e-commerce (copia di allbirds.it) realizzata con Angular 13 + FakeStoreAPI.
+      </p>
+    </div>
+
+    <div class="cols">
+      <div class="col">
+        <h4>Servizi</h4>
+        <a href="#" (click)="$event.preventDefault()">Newsletter</a>
+        <a href="#" (click)="$event.preventDefault()">FAQ</a>
+        <a href="#" (click)="$event.preventDefault()">Spedizioni & Resi</a>
+        <a href="#" (click)="$event.preventDefault()">Opzioni di pagamento</a>
+      </div>
+
+        <div class="col">
+        <h4>Shop</h4>
+        <a routerLink="/products">Tutti i prodotti</a>
+        <a routerLink="/products" [queryParams]="qpWomen">Donna</a>
+        <a routerLink="/products" [queryParams]="qpMen">Uomo</a>
+        <a routerLink="/products" [queryParams]="qpJewelery">Gioielli</a>
+      </div>
+
+      <div class="col">
+        <h4>Contatti</h4>
+        <p class="label">Chiamaci al:</p>
+        <a href="tel:+39066472303">+39 06 6472303</a>
+        <p class="label">Oppure scrivici una email</p>
+        <a href="mailto:service@allbirds.eu">servicemybirds@mail.fake</a>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="bottom">
+    <span>© {{ year }} MyBirds</span>
+    <span class="sep">•</span>
+    <span>Made by Sebastiano Ticli</span>
+  </div>
+</footer>

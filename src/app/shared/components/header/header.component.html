@@ -1,0 +1,30 @@
+<header class="header">
+  <!-- SINISTRA: MENU -->
+  <nav class="menu left">
+    <button type="button" (click)="goWomen()">DONNA</button>
+    <button type="button" (click)="goMen()">UOMO</button>
+    <button type="button" (click)="goJewelery()">GIOIELLI</button>
+    <button type="button" (click)="goShop()">SHOP</button>
+  </nav>
+
+  <!-- CENTRO: LOGO -->
+  <button class="logo" type="button" (click)="goHome()">
+    MyBirds
+  </button>
+
+  <!-- DESTRA: SEARCH + CART -->
+  <div class="right">
+    <form class="search" (submit)="$event.preventDefault(); onSearchSubmit()">
+      <input
+        type="search"
+        placeholder="Cerca..."
+        [(ngModel)]="query"
+        name="q"
+      />
+    </form>
+
+    <button class="cart" type="button" (click)="goCart()">
+      Cart <span class="badge">{{ totalQty }}</span>
+    </button>
+  </div>
+</header>

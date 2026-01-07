@@ -1,0 +1,15 @@
+<p *ngIf="loading">Caricamento...</p>
+<p *ngIf="error">{{ error }}</p>
+
+<section *ngIf="!loading && product" class="detail">
+  <img [src]="product.image" />
+
+  <div>
+    <h1>{{ product.title }}</h1>
+    <p>{{ product.description }}</p>
+    <p class="price">{{ product.price | currency:'EUR' }}</p>
+    <p>★ {{ product.rating.rate }}</p>
+
+    <button (click)="addToCart()">Aggiungi al carrello</button>
+  </div>
+</section>

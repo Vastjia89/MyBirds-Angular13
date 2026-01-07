@@ -1,0 +1,28 @@
+<section class="hero">
+  <div class="hero-content">
+    <h1>Comfort everyday.</h1>
+    <p>Design essenziale, materiali sostenibili e comfort quotidiano.</p>
+
+    <div class="cta">
+      <a class="btn primary" routerLink="/products">Vai allo Shop</a>
+      <a class="btn ghost" routerLink="/products">Esplora collezione</a>
+    </div>
+  </div>
+</section>
+
+<section class="featured">
+  <div class="featured-head">
+    <h2>Best Sellers</h2>
+    <a routerLink="/products">Vedi tutto →</a>
+  </div>
+
+  <p *ngIf="loading">Caricamento...</p>
+  <p *ngIf="error">{{ error }}</p>
+
+  <app-product-grid
+    *ngIf="!loading && !error"
+    [products]="featured"
+    (view)="goToDetails($event)"
+    (add)="addToCart($event)"
+  ></app-product-grid>
+</section>

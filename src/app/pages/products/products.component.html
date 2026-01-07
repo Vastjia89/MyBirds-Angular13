@@ -1,0 +1,20 @@
+<section class="shop">
+  <app-filters-sidebar
+    [categories]="categories"
+    (filtersChange)="onFiltersChange($event)"
+  ></app-filters-sidebar>
+
+  <div class="content">
+    <h1>Shop</h1>
+
+    <p *ngIf="loading">Caricamento...</p>
+    <p *ngIf="error">{{ error }}</p>
+
+    <app-product-grid
+      *ngIf="!loading && !error"
+      [products]="viewProducts"
+      (view)="goToDetails($event)"
+      (add)="addToCart($event)"
+    ></app-product-grid>
+  </div>
+</section>

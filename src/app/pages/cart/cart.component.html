@@ -1,0 +1,28 @@
+<h1>Carrello</h1>
+
+<p *ngIf="items.length === 0">Carrello vuoto</p>
+
+<div *ngFor="let it of items" class="row">
+  <img [src]="it.product.image" width="60" />
+
+  <div>
+    <strong>{{ it.product.title }}</strong>
+    <div>{{ it.product.price | currency:'EUR' }}</div>
+  </div>
+
+  <input
+    type="number"
+    min="1"
+    [value]="it.qty"
+    (input)="changeQty(it.product.id, $any($event.target).value)"
+  />
+
+  <button (click)="remove(it.product.id)">Rimuovi</button>
+</div>
+
+<hr />
+
+<p><strong>Totale:</strong> {{ total | currency:'EUR' }}</p>
+<button (click)="clear()" [disabled]="items.length === 0">
+  Svuota carrello
+</button>

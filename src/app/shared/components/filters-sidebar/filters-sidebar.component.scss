@@ -1,0 +1,21 @@
+.filters {
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  input, select, button {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+  }
+
+  button {
+    cursor: pointer;
+    background: #111;
+    color: #fff;
+    border: none;
+  }
+}

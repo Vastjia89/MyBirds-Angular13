@@ -1,0 +1,23 @@
+<aside class="filters" [formGroup]="form">
+  <h2>Filtri</h2>
+
+  <input formControlName="q" placeholder="Cerca..." (input)="emit()" />
+
+  <select formControlName="category" (change)="emit()">
+    <option value="">Tutte le categorie</option>
+    <option *ngFor="let c of categories" [value]="c">{{ c }}</option>
+  </select>
+
+  <input type="number" formControlName="minPrice" placeholder="Prezzo min" (input)="emit()" />
+  <input type="number" formControlName="maxPrice" placeholder="Prezzo max" (input)="emit()" />
+
+  <select formControlName="minRating" (change)="emit()">
+    <option [ngValue]="null">Qualsiasi rating</option>
+    <option [ngValue]="1">1+ stelle</option>
+    <option [ngValue]="2">2+ stelle</option>
+    <option [ngValue]="3">3+ stelle</option>
+    <option [ngValue]="4">4+ stelle</option>
+  </select>
+
+  <button type="button" (click)="reset()">Reset</button>
+</aside>

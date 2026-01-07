@@ -1,0 +1,17 @@
+<article class="card">
+  <img class="img" [src]="product.image" [alt]="product.title" />
+
+  <div class="body">
+    <h3 class="title">{{ product.title }}</h3>
+  
+    <div class="meta">
+      <span class="price">{{ product.price | currency:'EUR':'symbol' }}</span>
+      <span class="rating">★ {{ product.rating.rate || 0 }}</span>
+    </div>
+  
+    <div class="actions">
+      <button type="button" (click)="onView()">Dettagli</button>
+      <button type="button" (click)="onAdd()">Aggiungi</button>
+    </div>
+  </div>
+</article>

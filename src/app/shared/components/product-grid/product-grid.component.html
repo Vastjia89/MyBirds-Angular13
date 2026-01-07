@@ -1,0 +1,8 @@
+<section class="grid">
+  <app-product-card
+    *ngFor="let p of products"
+    [product]="p"
+    (view)="view.emit($event)"
+    (add)="add.emit($event)"
+  ></app-product-card>
+</section>

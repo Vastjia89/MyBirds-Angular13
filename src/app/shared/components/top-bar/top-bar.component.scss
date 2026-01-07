@@ -1,0 +1,12 @@
+.topbar {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 12px;
+  font-size: 12px;
+  border-bottom: 1px solid #eee;
+  background: #821b1b;
+  color: #ffffff;
+  flex-wrap: wrap;
+}
