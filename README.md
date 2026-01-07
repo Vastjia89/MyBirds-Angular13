@@ -20,17 +20,15 @@ L’obiettivo principale è dimostrare la comprensione dei concetti fondamentali
 - Curare UX e responsive design senza framework esterni
 
 ## 📸 **Screenshots**
-![Logo](screenshots/logo.png)
-
-![Home page](screenshots/navbar+hero.png )
+![Home page](screenshots/navbar-hero.png)
 
 ![Lista prodotti](screenshots/prodotti.png)
 
-![Filtri prodotti](screenshots/prodotti+filtri.png)
+![Filtri prodotti](screenshots/prodotti-filtri.png)
 
 ![Carrello](screenshots/carrello.png)
 
-![Footer e Contatti](screenshots/footer+contatti.png)
+![Footer e Contatti](screenshots/footer-contatti.png)
 
 ![VSCode](screenshots/vscode.png)
 
